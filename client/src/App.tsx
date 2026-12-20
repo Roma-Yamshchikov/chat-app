@@ -11,12 +11,12 @@ export const App = () => {
   };
 
   return (
-    <div>
+    <main>
       {userName ? (
         <Chat userName={userName} />
       ) : (
         <UserNameForm onSubmit={saveUserName} />
       )}
-    </div>
+    </main>
   );
 };
