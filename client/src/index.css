@@ -40,7 +40,7 @@ body {
     flex-direction: column;
   }
 
-  .chat main.column {
+  .chat .chat-main {
     flex: 1;
     min-height: 0;
   }
